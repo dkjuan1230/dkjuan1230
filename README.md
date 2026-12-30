@@ -4,33 +4,45 @@
 
 ## English
 
-I’ve spent 10+ years building native Android apps in Kotlin and Java. My work spans automotive interfaces, connected devices, SDK integration and field service apps. I’m open to relocating to Japan.
+I build Android apps in Kotlin and Java. Over the past decade, I’ve worked on in-vehicle software, connected devices, audio and SDK integration. Based in Shanghai and open to relocating to Japan.
 
-**[Explore the Android portfolio](https://github.com/dkjuan1230/android-portfolio)** · [Run three Kotlin examples](https://github.com/dkjuan1230/android-portfolio/tree/main/demos/android-state-examples) · [Review the checks](https://github.com/dkjuan1230/android-portfolio/blob/main/demos/android-state-examples/Checks.kt)
+### Code you can inspect
 
-| Area | Where to start | What to look for |
-| --- | --- | --- |
-| Automotive | [In-vehicle manual](https://github.com/dkjuan1230/android-automotive-manual) | How a search result opens the right page when two chapters share a title |
-| Field service | [Android](https://github.com/dkjuan1230/android-vehicle-maintenance) · [iOS](https://github.com/dkjuan1230/ios-vehicle-maintenance) | How a repair record resumes after a photo upload fails |
-| Offline sync | [Work orders](https://github.com/dkjuan1230/android-offline-work-orders) | What happens when a server accepts a request but the reply never arrives |
-| Device integration | [Kotlin simulations](https://github.com/dkjuan1230/android-portfolio/tree/main/demos/android-state-examples) · [JNI audio meter](https://github.com/dkjuan1230/android-portfolio/tree/main/demos/android-jni-audio-meter) | Duplicate readings across connections and PCM processing in C++ |
-| Debugging | [WebView Lab](https://github.com/dkjuan1230/android-webview-lab) | Why a finished page can still look blank |
-| Desktop tooling | [Illustration editor](https://github.com/dkjuan1230/technical-illustration-tool) | How annotations become printable service diagrams |
+| Application | Follow one decision through the code |
+| --- | --- |
+| [AutoStep · Android](https://github.com/dkjuan1230/android-vehicle-maintenance) | If a photo upload fails, [how does a retry skip completed files?](https://github.com/dkjuan1230/android-vehicle-maintenance/blob/c0b2a488ce1508546bbcbc537622072609856e12/app/src/main/java/com/dhst/autostep/manager/TaskSubmission.kt#L28-L60) See also [five recording and state tests](https://github.com/dkjuan1230/android-vehicle-maintenance/blob/c0b2a488ce1508546bbcbc537622072609856e12/app/src/test/java/com/dhst/autostep/manager/RecordingTest.kt#L9-L82). |
+| [In-vehicle manual](https://github.com/dkjuan1230/android-automotive-manual) | If chapters share a title, [how does search open the right page?](https://github.com/dkjuan1230/android-automotive-manual/blob/557bd3079bc35e7312a8eef2f5f26de1f8d0295a/app/src/main/java/com/autolink/multilanguage/MainActivity.java#L900-L922) |
+
+### Commercial work
+
+These case studies describe my contributions to team projects. The diagrams are redrawn for this portfolio. The commercial source is private.
+
+- **[Reading pen](https://github.com/dkjuan1230/android-portfolio/blob/main/case-studies/reading-pen.md)** · Bluetooth reconnection, Wi-Fi setup, MQTT messages and firmware updates on phones and tablets.
+- **[Learning games](https://github.com/dkjuan1230/android-portfolio/blob/main/case-studies/game-audio.md)** · Recording, sound level checks, audio conversion and speech recognition results returned to a web game.
+- **[Health devices](https://github.com/dkjuan1230/android-portfolio/blob/main/case-studies/health-devices.md)** · Android screens, integration of another team’s device SDK and submission of readings.
+
+[Full portfolio and code walkthroughs →](https://github.com/dkjuan1230/android-portfolio)
 
 ## 日本語
 
-Kotlin と Java を中心に、Android アプリの開発に10年以上携わってきました。車載 HMI、機器連携、SDK 開発、業務アプリの開発を経験し、日本への転居も可能です。
+Kotlin と Java を中心に、Android アプリの開発に10年以上携わってきました。車載アプリ、機器連携、音声処理、SDK 開発を経験しています。上海在住で、日本への転居が可能です。
 
-**[担当した業務と作品一覧](https://github.com/dkjuan1230/android-portfolio#日本語)**
+**公開コード**　[整備記録の送信再開](https://github.com/dkjuan1230/android-vehicle-maintenance/blob/c0b2a488ce1508546bbcbc537622072609856e12/app/src/main/java/com/dhst/autostep/manager/TaskSubmission.kt#L28-L60) · [回帰テスト](https://github.com/dkjuan1230/android-vehicle-maintenance/blob/c0b2a488ce1508546bbcbc537622072609856e12/app/src/test/java/com/dhst/autostep/manager/RecordingTest.kt#L9-L82) · [同名の章を区別する車載マニュアル検索](https://github.com/dkjuan1230/android-automotive-manual/blob/557bd3079bc35e7312a8eef2f5f26de1f8d0295a/app/src/main/java/com/autolink/multilanguage/MainActivity.java#L900-L922)
 
-- **車載・整備**　[電子マニュアル](https://github.com/dkjuan1230/android-automotive-manual#日本語)では検索結果と目次の同期、[整備記録](https://github.com/dkjuan1230/android-vehicle-maintenance#日本語)では写真の送信再開を確認できます。
-- **通信・SDK**　[オフライン作業指示](https://github.com/dkjuan1230/android-offline-work-orders#日本語)で再送処理を比較できます。[Kotlin の実行例](https://github.com/dkjuan1230/android-portfolio/tree/main/demos/android-state-examples#日本語)では機器の再接続、車載設定の応答遅延、決済タイムアウトを模擬しています。
-- **描画・音声**　[WebView の表示検証](https://github.com/dkjuan1230/android-webview-lab#日本語)と[JNI による音声レベル計測](https://github.com/dkjuan1230/android-portfolio/tree/main/demos/android-jni-audio-meter#日本語)は、外部サービスなしで確認できます。
+**実務での担当範囲**　[音声ペンの Bluetooth・Wi-Fi 接続](https://github.com/dkjuan1230/android-portfolio/blob/main/case-studies/reading-pen.md#日本語) · [学習ゲームの録音と音声認識 API 連携](https://github.com/dkjuan1230/android-portfolio/blob/main/case-studies/game-audio.md#日本語) · [他部署の SDK を利用した健康測定機器の画面開発](https://github.com/dkjuan1230/android-portfolio/blob/main/case-studies/health-devices.md#日本語)
+
+業務用のソースコードは非公開です。各事例の図は説明用に作成しました。
+
+[プロジェクト一覧とコード解説 →](https://github.com/dkjuan1230/android-portfolio#日本語)
 
 ## 中文说明
 
-我有十多年的原生 Android 开发经验，主要使用 Kotlin 和 Java。可以从[项目总览和个人分工](https://github.com/dkjuan1230/android-portfolio#中文说明)开始，或按感兴趣的问题直接看代码。
+我有十多年的原生 Android 开发经验，主要使用 Kotlin 和 Java，做过车载应用、智能设备、音频处理和 SDK 开发。现居上海，可赴日工作。
 
-- **车载与维修**　[车载手册](https://github.com/dkjuan1230/android-automotive-manual#中文说明)如何区分同名章节？[Android](https://github.com/dkjuan1230/android-vehicle-maintenance#中文说明) 和 [iOS](https://github.com/dkjuan1230/ios-vehicle-maintenance#中文说明) 如何保存上传进度？
-- **设备和 SDK**　[三个 Kotlin 模拟示例](https://github.com/dkjuan1230/android-portfolio/tree/main/demos/android-state-examples#中文说明)展示断线重传、过期回调和支付结果查询。[JNI 示例](https://github.com/dkjuan1230/android-portfolio/tree/main/demos/android-jni-audio-meter#中文说明)演示 Kotlin 调用 C++。
-- **可靠性与工具**　[离线工单](https://github.com/dkjuan1230/android-offline-work-orders#中文说明)验证重复提交，[WebView 实验](https://github.com/dkjuan1230/android-webview-lab#中文说明)排查白屏，[技术插图工具](https://github.com/dkjuan1230/technical-illustration-tool#中文说明)制作维修图稿。
+**公开代码**　[维修照片上传失败后如何续传](https://github.com/dkjuan1230/android-vehicle-maintenance/blob/c0b2a488ce1508546bbcbc537622072609856e12/app/src/main/java/com/dhst/autostep/manager/TaskSubmission.kt#L28-L60) · [计时与状态测试](https://github.com/dkjuan1230/android-vehicle-maintenance/blob/c0b2a488ce1508546bbcbc537622072609856e12/app/src/test/java/com/dhst/autostep/manager/RecordingTest.kt#L9-L82) · [车载手册如何定位同名章节](https://github.com/dkjuan1230/android-automotive-manual/blob/557bd3079bc35e7312a8eef2f5f26de1f8d0295a/app/src/main/java/com/autolink/multilanguage/MainActivity.java#L900-L922)
+
+**商业项目分工**　[点读笔连接与资源管理](https://github.com/dkjuan1230/android-portfolio/blob/main/case-studies/reading-pen.md#中文说明) · [学习游戏录音与语音识别接入](https://github.com/dkjuan1230/android-portfolio/blob/main/case-studies/game-audio.md#中文说明) · [健康设备 SDK 调用、页面和上报](https://github.com/dkjuan1230/android-portfolio/blob/main/case-studies/health-devices.md#中文说明)
+
+商业项目源码未公开，流程图按实际经历重绘。
+
+[完整作品集与代码导读 →](https://github.com/dkjuan1230/android-portfolio#中文说明)
